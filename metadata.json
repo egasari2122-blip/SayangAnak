@@ -1,0 +1,8 @@
+{
+  "name": "Monitor Tumbuh Kembang",
+  "description": "Aplikasi panduan dan pemantau tumbuh kembang anak, mencakup imunisasi wajib, grafik pertumbuhan (BB/TB), dan mileston perkembangan serta blueprint sistem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
